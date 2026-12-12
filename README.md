@@ -21,7 +21,7 @@
 
 ### 📫 Contato
 - LinkedIn: https://www.linkedin.com/in/claudiodelimatosta
-- GitHub: https://github.com/Eng-Soft-Claudio
+- GitHub: https://github.com/Engenheiro-Claudio-Lima
 
 ---
 ⭐ Obrigado por visitar meu perfil!
